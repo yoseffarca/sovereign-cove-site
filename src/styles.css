@@ -1188,3 +1188,39 @@
   white-space: nowrap;
   line-height: 2;
 }
+
+/* ---------- Content photos: show the whole frame at every screen size ----------
+   Photos beside or below text keep their own proportions instead of being cropped
+   into fixed frames. Full-screen heroes stay full-bleed. */
+.split .pic,
+.split .pic img,
+.chapter .pic img,
+.pair .pic img,
+.wide .pic img,
+.gallery img {
+  height: auto;
+}
+.chapter .pic,
+.pair .pic,
+.wide .pic {
+  aspect-ratio: auto !important;
+}
+.split .pic:hover img,
+.chapter:hover .pic img {
+  transform: none;
+}
+.gallery {
+  align-items: start;
+}
+.gallery div {
+  height: auto;
+}
+.feature {
+  height: auto;
+  min-height: 0;
+}
+.feature > img {
+  position: static;
+  display: block;
+  height: auto;
+}

@@ -106,7 +106,7 @@ function Estate() {
 
       <div className="story">
         <Feature block={b.cove} />
-        <Wide block={tiki} ratio="16 / 10" position="center 15%" />
+        <Wide block={tiki} />
         <Split block={b.arrival} />
         <Split block={b.landingNight} reverse />
         <Pair blocks={[b.seaplane, b.approach]} />
