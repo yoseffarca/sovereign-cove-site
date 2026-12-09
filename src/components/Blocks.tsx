@@ -38,11 +38,22 @@ export function Split({ block, reverse }: { block: Block; reverse?: boolean }) {
 }
 
 /** Wide photo with a caption row beneath. */
-export function Wide({ block, kicker }: { block: Block; kicker?: string }) {
+export function Wide({
+  block,
+  kicker,
+  ratio,
+  position,
+}: {
+  block: Block;
+  kicker?: string;
+  /** Overrides the default 2.17:1 frame, for photos that should show more of the scene. */
+  ratio?: string;
+  position?: string;
+}) {
   return (
     <figure className="wide in-view">
-      <div className="pic">
-        <img src={block.image} alt={block.alt} loading="lazy" />
+      <div className="pic" style={ratio ? { aspectRatio: ratio } : undefined}>
+        <img src={block.image} alt={block.alt} loading="lazy" style={position ? { objectPosition: position } : undefined} />
       </div>
       <figcaption>
         <div>
