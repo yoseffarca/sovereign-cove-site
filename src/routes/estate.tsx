@@ -56,8 +56,8 @@ function Estate() {
       <section className="hero tall">
         <img
           src={media.discoverHero}
-          alt="Two turquoise Adirondack chairs facing the calm Florida Keys ocean at The Sovereign Cove"
-          className="brightness-125"
+          alt="Two teal Adirondack chairs on the sand beside a kayak and palms, facing calm turquoise water at The Sovereign Cove"
+          style={{ objectPosition: "center 65%" }}
         />
         <div className="shade" />
         <div className="inner">
