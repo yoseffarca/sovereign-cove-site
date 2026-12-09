@@ -35,6 +35,14 @@ const pillars = [
   },
 ];
 
+const tiki: b.Block = {
+  kicker: "The Shore",
+  title: "The tiki",
+  line: "A long thatched pavilion on the sand, open to the water, for cocktail hours and receptions in the shade.",
+  image: "/images/estate-tiki.jpg",
+  alt: "Long thatched tiki pavilion on a white-sand beach, framed by palms, across calm turquoise water",
+};
+
 // Site photos that are not part of the brochure sequence.
 const gallery = [
   { image: media.aboutLocation, alt: "Oceanfront putting green framed by palms overlooking the turquoise sea at The Sovereign Cove" },
@@ -56,8 +64,8 @@ function Estate() {
       <section className="hero tall">
         <img
           src={media.discoverHero}
-          alt="Two turquoise Adirondack chairs facing the calm Florida Keys ocean at The Sovereign Cove"
-          className="brightness-125"
+          alt="Two teal Adirondack chairs on the sand beside a kayak and palms, facing calm turquoise water at The Sovereign Cove"
+          style={{ objectPosition: "center 65%" }}
         />
         <div className="shade" />
         <div className="inner">
@@ -98,6 +106,7 @@ function Estate() {
 
       <div className="story">
         <Feature block={b.cove} />
+        <Wide block={tiki} />
         <Split block={b.arrival} />
         <Split block={b.landingNight} reverse />
         <Pair blocks={[b.seaplane, b.approach]} />
