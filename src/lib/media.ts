@@ -10,7 +10,8 @@ export const media = {
   // Two teal Adirondack chairs on the beach (replaced the earlier chairs photo, Dec 2026).
   discoverHero: "/images/estate-beach-chairs.jpg",
   discoverLuxury: wix("1119da_3c3c278c8e96454a967270c821cd367f~mv2.png"),
-  discoverSecurity: wix("1119da_4cd554d12de649589652558ca523cd01~mv2.png"),
+  // Same teal chairs photo as the Estate page top (replaced the portrait beach photo, Dec 2026).
+  discoverSecurity: "/images/estate-beach-chairs.jpg",
   discoverService: wix("1119da_ff4501485bd1441ea3093e80cc263c4a~mv2.png"),
   queriesFiller: wix("1119da_cca26600e4da4047a08875dab254b496~mv2.jpg"),
   homeVideo: "https://video.wixstatic.com/video/1119da_9077447eb54a4d17903e96f49635acca/file",

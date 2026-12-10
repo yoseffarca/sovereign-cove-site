@@ -25,7 +25,7 @@ const pillars = [
     title: "Security",
     body: "The estate is held behind quiet, considered protections — a controlled approach, discreet surveillance, and a perimeter watched without intrusion. Privacy here is absolute, and never spoken of.",
     image: media.discoverSecurity,
-    alt: "Tranquil private beach with turquoise water, palm trees, and lounge chairs overlooking a distant island",
+    alt: "Two teal Adirondack chairs on a quiet private beach beside a kayak and palms, facing calm turquoise water",
   },
   {
     title: "Service",
