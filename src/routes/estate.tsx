@@ -65,7 +65,6 @@ function Estate() {
         <img
           src={media.discoverHero}
           alt="Two teal Adirondack chairs on the sand beside a kayak and palms, facing calm turquoise water at The Sovereign Cove"
-          style={{ objectPosition: "center 65%" }}
         />
         <div className="shade" />
         <div className="inner">
