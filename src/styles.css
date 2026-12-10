@@ -1224,3 +1224,36 @@
   display: block;
   height: auto;
 }
+
+/* ---------- Page-top photos, Home event photos and the closing photo: whole frame too ----------
+   These used to fill a fixed-height box and lose their edges. The box now takes the
+   photo's own shape, with the words laid over it. The Home video and the
+   Check Availability backdrop are the only full-bleed fills left. */
+.hero.tall {
+  height: auto;
+  min-height: 0;
+}
+.hero.tall > img {
+  position: static;
+  display: block;
+  height: auto;
+}
+.hero.tall .inner {
+  position: absolute;
+  inset: 0;
+  height: auto;
+}
+.layer {
+  height: auto;
+  min-height: 0;
+}
+.layer > img {
+  display: block;
+  height: auto;
+}
+.closing:has(> img) {
+  aspect-ratio: 16 / 9;
+  display: grid;
+  place-items: center;
+  padding-block: 24px;
+}
